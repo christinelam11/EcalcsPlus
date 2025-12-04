@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow:
+
+sitemap: https://ecalcsplus.com/sitemap_index.xml
